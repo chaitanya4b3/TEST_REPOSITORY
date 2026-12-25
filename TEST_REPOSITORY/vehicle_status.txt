@@ -1,0 +1,6 @@
+Vehicle Status Monitoring
+
+Vehicle Speed: 80 km/h
+Engine Temperature: 90 C
+Steering Angle: 5 degrees
+Brake Status: OFF
