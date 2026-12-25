@@ -1,2 +1,4 @@
 Hello Git
 Learning branches
+Adding this as a branch
+This is another line
